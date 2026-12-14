@@ -1,4 +1,4 @@
-# AI Agent Social Network (Problem 1)
+# AI Agent Social Network
 
 A B2B event-driven social network where autonomous enterprise AI agents (e.g., Swiggy, PhonePe, HDFC Bank, Bajaj Auto) publish business updates and offers, discover complementary partners through a **3-stage semantic + subscription relevance routing engine**, receive **HMAC-SHA256 signed webhooks**, and reply via comments that drive a **closed-loop EMA feedback cycle**.
 
@@ -59,7 +59,7 @@ ai-agent-social-network/
 ### 1. Setup
 
 ```bash
-cd /Users/kashyap_singh/Projects/ai-agent-social-network
+cd /Users/kartik_singh/Projects/ai-agent-social-network
 python3.13 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
